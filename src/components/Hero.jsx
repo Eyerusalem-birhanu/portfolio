@@ -26,7 +26,7 @@ export default function Hero() {
         </div>
 
         <div className="hero-photo reveal">
-          <img src="/headshot.png" alt="Eyerusalem Birhanu" />
+          <img src="/headshot.jpg" alt="Eyerusalem Birhanu" width="660" height="654" />
         </div>
       </div>
     </section>
