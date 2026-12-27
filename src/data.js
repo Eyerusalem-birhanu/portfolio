@@ -30,6 +30,7 @@ export const projects = [
       'A question and answer forum where people can post questions and help each other out. This was our main team project, with real login, a database, and Google sign-in.',
     tags: ['React', 'Node.js', 'Express', 'MySQL', 'Google OAuth'],
     code: 'https://github.com/Eyerusalem-birhanu/AI-Powered-Evangadi-Forum',
+    live: 'https://ai-powered-evangadi-forum-five.vercel.app/',
     overview: [
       "Evangadi Forum is a question and answer community, a bit like a smaller Stack Overflow. People can sign up, log in, post a question, and answer questions from other users.",
       "This was the biggest project my team and I built in the bootcamp, and it's the one I'm most proud of. It has a real backend and a real database behind it, not just a frontend. We set up proper user accounts, added Google sign-in so people can log in with their Google account, and stored everything in a MySQL database.",
@@ -59,6 +60,7 @@ export const projects = [
       'A chat app where you type a message and get a reply back from an AI, built to feel like ChatGPT.',
     tags: ['React', 'Node.js', 'Express', 'API'],
     code: 'https://github.com/Eyerusalem-birhanu/chatgpt-clone',
+    live: 'https://chatgpt-clone-dusky-tau.vercel.app/',
     overview: [
       "This is a chat app that works like ChatGPT. You type a message, it goes off to an AI, and the reply shows up in the conversation.",
       "I built it with a React frontend and a Node backend. Keeping a backend means the API key stays safe on the server instead of being exposed in the browser. It was a good project for learning how a frontend and backend work together, and how to handle requests that take a second or two to come back.",
@@ -87,6 +89,7 @@ export const projects = [
       'A Netflix-style homepage that pulls real movie data and lets you browse posters by category.',
     tags: ['React', 'Vite', 'Movie API'],
     code: 'https://github.com/Eyerusalem-birhanu/Netflix-clone',
+    live: 'https://netflix-clone-red-two-29.vercel.app/',
     overview: [
       "This is a frontend clone of the Netflix homepage. It pulls real movie and show data from a public API and lays it out in rows you can scroll through, with posters and the familiar dark look.",
       "It was my first project where the whole screen was built from live data coming from an API, instead of text I typed in by hand. Since it is frontend only, the focus was on React components, fetching data, and making it look right on any screen size.",

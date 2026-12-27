@@ -41,6 +41,11 @@ export default function Projects() {
                 </div>
                 <div className="card-links">
                   <Link to={`/projects/${p.slug}`}>View details →</Link>
+                  {p.live && (
+                    <a href={p.live} target="_blank" rel="noopener noreferrer">
+                      Live demo ↗
+                    </a>
+                  )}
                   {p.code && (
                     <a href={p.code} target="_blank" rel="noopener noreferrer">
                       Code ↗

@@ -60,7 +60,17 @@ export default function ProjectDetail({ theme, onToggleTheme }) {
             </div>
 
             <div className="detail-actions">
-              <a href={project.code} target="_blank" rel="noopener noreferrer" className="btn btn-primary">
+              {project.live && (
+                <a href={project.live} target="_blank" rel="noopener noreferrer" className="btn btn-primary">
+                  Visit live site ↗
+                </a>
+              )}
+              <a
+                href={project.code}
+                target="_blank"
+                rel="noopener noreferrer"
+                className={project.live ? 'btn btn-ghost' : 'btn btn-primary'}
+              >
                 View code on GitHub ↗
               </a>
             </div>
